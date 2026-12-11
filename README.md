@@ -4,6 +4,10 @@ RiverGap evaluates next-day streamflow prediction intervals when recent gauge re
 
 The study uses archived CAMELS-US observations. Its conclusions apply to the selected basins and simulated delays. The [evidence review](evidence_review.md) documents the prior work and scope of the comparison. The [US Army Corps of Engineers' HEC-HMS manual](https://www.hec.usace.army.mil/confluence/hmsdocs/hmsum/4.12/forecasting-streamflow/forecast-alternatives) describes the role of recent observations in operational forecasting.
 
+## Results
+
+Across the available days in 72 basins and water years 2003–2014, RiverGap's mean interval score was 0.77% lower than the score of the same approach without the disagreement input at 3- and 7-day delays. This is a descriptive result. Three of the 864 basin-year combinations had no observed flow values, so the prespecified confirmatory criterion could not be evaluated. On high-flow days, the direct-quantile model had a lower interval score than RiverGap at both delays. [Report in Russian](results/report.md) · [Machine-readable results](results/result.json) · [Reproduction record](results/reproduction.json)
+
 ## Reproduce on Windows
 
 Use 64-bit CPython 3.12 and run these commands from the repository root in PowerShell. The data download is about 3.4 GB and can temporarily use about twice that much disk space.

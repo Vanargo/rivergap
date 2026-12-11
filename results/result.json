@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "persistence": 9.77209236216706,
+    "age": 7.104380986856367,
+    "no_gap_signal": 4.963933903256166,
+    "rivergap": 4.9256437372998105,
+    "direct_quantiles": 5.025157997454232
+  },
+  "delta_percent": 0.7713673611012051,
+  "intervals": {},
+  "omit_one_year": {},
+  "absolute_difference": 0.03829016595635526,
+  "reason": "missing_evaluation_basin_year",
+  "verdict": "unavailable",
+  "independent_scores": {
+    "no_gap_signal": 4.963933903256167,
+    "rivergap": 4.925643737299816
+  }
+}

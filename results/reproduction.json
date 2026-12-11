@@ -1,0 +1,601 @@
+{
+  "status": "complete",
+  "mode": "confirm",
+  "utc_timestamp": "20261211T064833.963527Z",
+  "threads": 6,
+  "platform": "Windows-2019Server-10.0.17763-SP0",
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "model_parameters": {
+    "max_iter": 150,
+    "max_leaf_nodes": 31,
+    "learning_rate": 0.1,
+    "min_samples_leaf": 100,
+    "max_bins": 255,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "categorical_features": null,
+    "random_state": 20261211
+  },
+  "periods": [
+    {
+      "first_year": 1982,
+      "last_year": 1996
+    },
+    {
+      "first_year": 1997,
+      "last_year": 2002
+    },
+    {
+      "first_year": 2003,
+      "last_year": 2014
+    }
+  ],
+  "source": {
+    "rivergap/__init__.py": "bed72155fc474209d38c6d9fff09835ffe7e9fc93d3338e558410a5831b85eb9",
+    "rivergap/__main__.py": "c0cf7fcdb952ac6943819ff506be472bc176ee4b821aef018f703e639a3dd038",
+    "rivergap/data.py": "46e07280a798b69325c9c142ffb9f70d9edb389122f57522b8dfec71d00dab0b",
+    "rivergap/download.py": "f33380239f0a953a284b608d9916de328e59972069f6952789a911d467ce5ad0",
+    "rivergap/model.py": "6e9fb2f371147396394ee9101f47084b07d020214e21ef8ef02c0231be3bcc3a",
+    "rivergap/report.py": "df9b2b77f5519b965ee4f422ca2dda19157068f4bd0dd4585e47a63daa268b24",
+    "rivergap/scores.py": "f88ecd015ecaf3ed8ee8130cc4cd97bcb7dcf654d201e8fe8e8825cbd7d67af6",
+    "research_protocol.md": "ece096a469bf380033a0e6955c936c699c0633ca2c4a0aec5d28679a3f3ea5b6",
+    "requirements-win-py312.lock": "b7a33863f40208c612ee1d4f6d8a5dc246dd876f79fbee3d8249a6f3e9ac71fd"
+  },
+  "git": {
+    "commit": "65095eb795849807c7b5853be0009f93c2dd143c",
+    "changed_study_files": false
+  },
+  "dependencies": {
+    "cloudpickle": "3.1.3",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "joblib": "1.6.0",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.10.8",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pip": "23.2.1",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "4.0.0",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0",
+    "tzdata": "2026.6"
+  },
+  "inputs": {
+    "basin_timeseries_v1p2_metForcing_obsFlow.zip": {
+      "md5": "8e9a466710e8270b58f01d332a87184f",
+      "sha256": "bb90fca29a5bab8f0b300787a5ab5a669a366f40ba95b6877b631a81133f7e5d",
+      "bytes": 3406626583
+    },
+    "camels_name.txt": {
+      "md5": "c96491b32c4df55a31bead7ceca7d64b",
+      "sha256": "f3a85272cd934c6e12386db5f21979675fc891844250a335135786ad9a2de445",
+      "bytes": 30417
+    }
+  },
+  "panel": [
+    {
+      "gauge": "01054200",
+      "region": "01",
+      "scale": 191.24275051315544,
+      "high": 395.0,
+      "train_days": 5359
+    },
+    {
+      "gauge": "01139800",
+      "region": "01",
+      "scale": 16.51238634254964,
+      "high": 37.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "01187300",
+      "region": "01",
+      "scale": 42.96946557802932,
+      "high": 96.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "01195100",
+      "region": "01",
+      "scale": 10.21147163452537,
+      "high": 22.0,
+      "train_days": 5341
+    },
+    {
+      "gauge": "01451800",
+      "region": "02",
+      "scale": 94.29474856188533,
+      "high": 203.19999999999982,
+      "train_days": 5389
+    },
+    {
+      "gauge": "01547700",
+      "region": "02",
+      "scale": 62.55383744665058,
+      "high": 144.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "01552000",
+      "region": "02",
+      "scale": 801.7112636852848,
+      "high": 1710.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "01596500",
+      "region": "02",
+      "scale": 78.15548524772684,
+      "high": 190.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "02051000",
+      "region": "03",
+      "scale": 43.74948093023256,
+      "high": 93.60000000000036,
+      "train_days": 5375
+    },
+    {
+      "gauge": "02212600",
+      "region": "03",
+      "scale": 60.73364074967526,
+      "high": 112.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "02381600",
+      "region": "03",
+      "scale": 17.29834848766005,
+      "high": 31.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "02408540",
+      "region": "03",
+      "scale": 420.60270922249026,
+      "high": 850.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "03078000",
+      "region": "05",
+      "scale": 123.7455576173687,
+      "high": 282.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "03186500",
+      "region": "05",
+      "scale": 352.6123881981815,
+      "high": 828.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "03213700",
+      "region": "05",
+      "scale": 1062.6739654852477,
+      "high": 2420.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "03368000",
+      "region": "05",
+      "scale": 15.136311003896827,
+      "high": 25.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "03456500",
+      "region": "06",
+      "scale": 142.24290220820188,
+      "high": 271.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "03471500",
+      "region": "06",
+      "scale": 114.07274076823158,
+      "high": 231.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "03479000",
+      "region": "06",
+      "scale": 185.0623492299128,
+      "high": 341.1999999999998,
+      "train_days": 5389
+    },
+    {
+      "gauge": "03604000",
+      "region": "06",
+      "scale": 801.3674151048432,
+      "high": 1380.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "04024430",
+      "region": "04",
+      "scale": 444.60679161254404,
+      "high": 1100.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "04027000",
+      "region": "04",
+      "scale": 649.2098719614029,
+      "high": 1500.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "04161580",
+      "region": "04",
+      "scale": 17.298051586565226,
+      "high": 36.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "04256000",
+      "region": "04",
+      "scale": 208.8888476526257,
+      "high": 422.59999999999945,
+      "train_days": 5389
+    },
+    {
+      "gauge": "05057000",
+      "region": "09",
+      "scale": 157.24231211727596,
+      "high": 381.1999999999998,
+      "train_days": 5389
+    },
+    {
+      "gauge": "05057200",
+      "region": "09",
+      "scale": 31.496910372982,
+      "high": 58.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "05087500",
+      "region": "09",
+      "scale": 43.790047819433816,
+      "high": 100.0,
+      "train_days": 5228
+    },
+    {
+      "gauge": "05123400",
+      "region": "09",
+      "scale": 30.90686027092225,
+      "high": 75.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "05408000",
+      "region": "07",
+      "scale": 200.76452031916867,
+      "high": 297.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "05413500",
+      "region": "07",
+      "scale": 179.0332158099833,
+      "high": 272.1999999999998,
+      "train_days": 5389
+    },
+    {
+      "gauge": "05466500",
+      "region": "07",
+      "scale": 369.9786045648543,
+      "high": 814.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "06452000",
+      "region": "10",
+      "scale": 660.6153349415476,
+      "high": 1500.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "06470800",
+      "region": "10",
+      "scale": 11.836613471887178,
+      "high": 23.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "06784000",
+      "region": "10",
+      "scale": 241.88810539988867,
+      "high": 354.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "06885500",
+      "region": "10",
+      "scale": 227.0002449434032,
+      "high": 337.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "07014500",
+      "region": "07",
+      "scale": 1624.8604564854334,
+      "high": 3031.999999999998,
+      "train_days": 5389
+    },
+    {
+      "gauge": "07057500",
+      "region": "11",
+      "scale": 863.1766561514196,
+      "high": 1550.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "07067000",
+      "region": "11",
+      "scale": 2532.375023195398,
+      "high": 4613.999999999996,
+      "train_days": 5389
+    },
+    {
+      "gauge": "07071500",
+      "region": "11",
+      "scale": 904.7376136574503,
+      "high": 1530.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "07167500",
+      "region": "11",
+      "scale": 89.25525700501021,
+      "high": 130.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "07291000",
+      "region": "08",
+      "scale": 285.1764705882353,
+      "high": 487.1999999999998,
+      "train_days": 5389
+    },
+    {
+      "gauge": "07292500",
+      "region": "08",
+      "scale": 1272.4965670810911,
+      "high": 2380.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "07362100",
+      "region": "08",
+      "scale": 473.56807014288364,
+      "high": 1300.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "07375000",
+      "region": "08",
+      "scale": 169.03414362590462,
+      "high": 303.39999999999964,
+      "train_days": 5389
+    },
+    {
+      "gauge": "08029500",
+      "region": "12",
+      "scale": 153.18797550565967,
+      "high": 259.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "08066200",
+      "region": "12",
+      "scale": 123.16984598255706,
+      "high": 163.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "08176900",
+      "region": "12",
+      "scale": 57.66705696789757,
+      "high": 51.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "08195000",
+      "region": "12",
+      "scale": 148.73390239376508,
+      "high": 241.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "08267500",
+      "region": "13",
+      "scale": 42.648508162882344,
+      "high": 107.0,
+      "train_days": 5329
+    },
+    {
+      "gauge": "08269000",
+      "region": "13",
+      "scale": 36.94117647058823,
+      "high": 96.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "08271000",
+      "region": "13",
+      "scale": 25.46153991319117,
+      "high": 63.0,
+      "train_days": 5299
+    },
+    {
+      "gauge": "08324000",
+      "region": "13",
+      "scale": 97.95691222861385,
+      "high": 241.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "09034900",
+      "region": "14",
+      "scale": 11.621178326220077,
+      "high": 38.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "09047700",
+      "region": "14",
+      "scale": 7.552384486917796,
+      "high": 17.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "09066200",
+      "region": "14",
+      "scale": 13.188876656092555,
+      "high": 44.19999999999982,
+      "train_days": 5359
+    },
+    {
+      "gauge": "09223000",
+      "region": "14",
+      "scale": 99.05347930970494,
+      "high": 260.1999999999998,
+      "train_days": 5389
+    },
+    {
+      "gauge": "09430500",
+      "region": "15",
+      "scale": 216.0742252737057,
+      "high": 459.1999999999998,
+      "train_days": 5389
+    },
+    {
+      "gauge": "09430600",
+      "region": "15",
+      "scale": 34.63801818519206,
+      "high": 94.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "09497800",
+      "region": "15",
+      "scale": 50.50578957134905,
+      "high": 96.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "09508300",
+      "region": "15",
+      "scale": 14.488289107441084,
+      "high": 25.199999999999818,
+      "train_days": 5389
+    },
+    {
+      "gauge": "10172700",
+      "region": "16",
+      "scale": 4.934867322323251,
+      "high": 9.3,
+      "train_days": 5389
+    },
+    {
+      "gauge": "10249300",
+      "region": "16",
+      "scale": 6.999287437372426,
+      "high": 15.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "10259200",
+      "region": "18",
+      "scale": 2.7705678233438484,
+      "high": 4.1,
+      "train_days": 5389
+    },
+    {
+      "gauge": "10329500",
+      "region": "16",
+      "scale": 45.33898682501391,
+      "high": 127.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "10343500",
+      "region": "16",
+      "scale": 13.379476711820375,
+      "high": 36.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "11237500",
+      "region": "18",
+      "scale": 48.990167941780186,
+      "high": 136.0,
+      "train_days": 5359
+    },
+    {
+      "gauge": "11274500",
+      "region": "18",
+      "scale": 21.04469660419373,
+      "high": 25.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "11468500",
+      "region": "18",
+      "scale": 201.3895156800891,
+      "high": 516.1999999999998,
+      "train_days": 5389
+    },
+    {
+      "gauge": "14137000",
+      "region": "17",
+      "scale": 1301.6513267767675,
+      "high": 2381.999999999998,
+      "train_days": 5389
+    },
+    {
+      "gauge": "14185000",
+      "region": "17",
+      "scale": 796.5522360363703,
+      "high": 1830.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "14236200",
+      "region": "17",
+      "scale": 785.5475969567638,
+      "high": 1700.0,
+      "train_days": 5389
+    },
+    {
+      "gauge": "14306500",
+      "region": "17",
+      "scale": 1361.3108183336426,
+      "high": 3390.0,
+      "train_days": 5389
+    }
+  ],
+  "before_evaluation": "2026-12-11T06:50:33.196009+00:00",
+  "resources": {
+    "seconds": 200.43700000003446,
+    "peak_mib": 1129.203125,
+    "run_bytes": 129401717
+  },
+  "pilot_repetition": {
+    "runs": [
+      "pilot-20261211T064315.595401Z",
+      "pilot-20261211T064814.772118Z"
+    ],
+    "same_forecasts_and_observations": true,
+    "same_result": true,
+    "decompressed_forecasts_sha256": "abc0c67f4e9306951492fcea275293926c1cc1d0fa75848fc901e5b2fd445a2f"
+  },
+  "decompressed_forecasts_sha256": "2096c6923f47cfd4bd8d2bfabec43eadbaa3b7ecfd5e4466c5cddd4dc3401256"
+}
