@@ -1,0 +1,13 @@
+.venv/
+.wheels/
+data/
+runs/
+__pycache__/
+*.py[cod]
+
+# Working references supplied for local use.
+/development_handoff.md
+/project_rules.txt
+/asp_dissertation_research_and_text_methodology_v02.md
+/bio_inspired_project_engineering_methodology_v03.md
+/text_generation_and_revision_regulation_v03.md
